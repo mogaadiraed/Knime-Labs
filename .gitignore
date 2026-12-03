@@ -1,0 +1,22 @@
+# Not versioned (see Criticalreadme.txt): datasets, Python environments, downloads
+data/
+envs/
+_downloads/
+*.part
+images_224/
+flower_photos/
+*.csv
+
+# KNIME workspace / executed workflow folders (only the reset .knwf exports are versioned)
+.metadata/
+*.knimeLock
+*.tmp
+
+# Python / editors / OS
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
